@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.tmp
+.pytest_cache/
+
+task-widget/tasks.json
+task-widget/state.json
+income-widget/income.json
+income-widget/state.json
+widget-shared.json
+
+widgets-app/dev-data/
+widgets-app/build/
+widgets-app/build_stage/
+widgets-app/dist/
